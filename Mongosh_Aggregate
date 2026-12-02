@@ -1,0 +1,12 @@
+/*
+db.Courses.aggregate([
+    {
+        $lookup: {
+            from: "Students",
+            localField: "StudentIds",
+            foreignField: "_id",
+            as: "Students"
+        }
+    }
+])
+*/
